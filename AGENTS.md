@@ -10,8 +10,6 @@ This repo is small enough to work in by reading its files (100 code files or few
 
 An Obsidian plugin that keeps a copy of a Fold memory space's notes in a vault. Start with [README.md](README.md): what it does, and how to build and test it (under Developing). The sync's rules are stated in the header comment of `src/sync.ts`.
 
-Start with [README.md](README.md): what the plugin does, and how to build and test it (under Developing).
-
 ## Rules for every change
 
 - **A script writes most of this repo** from the maintainers' own source: `src/` (with `src/api/`, copied from their web app), `e2e/`, `README.md`, `LICENSE`, `manifest.json`, `package.json`, `tsconfig*.json`, `esbuild.config.mjs`, `versions.json`, `.gitignore` and `.github/workflows/release.yml`. An edit made to them here is overwritten at the next release. Open an issue describing the change, and the maintainers make it at the source. This file, the tool pointer files and `pnpm-lock.yaml` are kept here by hand.
